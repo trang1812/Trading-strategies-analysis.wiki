@@ -1,0 +1,1 @@
+Explored variations of trading strategies (equal weight, risk parity, trend following, volatility targeting) based on Kenneth French dataset (daily returns for 17 US industries) and concluded key findings about volatility, returns, and sharp ratio.
